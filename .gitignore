@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+backend/venv/
+.pip-cache/
+.npm-cache/
+tmp/
+
+# Build
+frontend/dist/
+
+# Environment
+backend/.env
+
+# Database
+backend/webi.db
+backend/static/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/

@@ -1,0 +1,14 @@
+node_modules
+frontend/node_modules
+frontend/dist
+backend/venv
+backend/__pycache__
+backend/uploads
+backend/webi.db
+backend/.env
+.npm-cache
+.pip-cache
+tmp
+.git
+*.md
+!README.md

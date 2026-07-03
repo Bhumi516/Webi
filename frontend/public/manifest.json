@@ -1,0 +1,16 @@
+{
+  "name": "Webi — Customize Websites",
+  "short_name": "Webi",
+  "description": "Customize websites tailored to your business with Webi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
